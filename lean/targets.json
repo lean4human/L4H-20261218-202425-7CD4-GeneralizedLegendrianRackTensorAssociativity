@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "9b9742e5ce6860f6bd7a1b4030c0af62570252cf4b796f190b5e3bca1d4df15f",
-      "source": {
-        "revision": "7d7bf06670c85b904829de7a9a29c90119d03d05",
-        "path": "README.md",
-        "sha256": "26e55c22a47fd2b41941d2ff5a340c35c24892dabe48c1a4979c3def27269bba",
-        "authors": [
-          "Lực Ta"
-        ],
-        "locator": "arXiv:2504.12671v4, page 23, Section 7, item (7), whether the ordinary tensor is associative in GLR.",
-        "prior_credit": "Lực Ta posed the question. Trureturing formalized a counterexample in GLR using a two-element trivial quandle twice and a three-element dihedral quandle, each equipped with the identity unary automorphism."
-      },
       "reading": {
         "en": {
           "statement": "In the category GLR of generalized Legendrian racks, does the ordinary tensor product admit a natural isomorphism from $A \\otimes (B \\otimes C)$ to $(A \\otimes B) \\otimes C$? Its component must be an isomorphism in GLR for every triple of objects, and the family must be natural in all three variables.",
@@ -35,7 +23,43 @@
           "title": "广义勒让德 rack 的普通张量积结合性",
           "value": "判定普通 GL-rack 张量积在全体广义勒让德 rack 三元组上是否有自然结合子。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The target contains no nonemptiness, cardinality, mediality or quandle restrictions. The fixed counterexample uses T, T, D with identity unary operations and the four-element test rack X.",
+        "correspondence": {
+          "conclusion": "The positive target is the existence of a family of GL-rack isomorphisms from A tensor (B tensor C) to (A tensor B) tensor C, natural jointly in A, B and C.",
+          "correspondence": "The seven clauses cover the selected category, all objects and morphisms, tensor presentation by universal property, bracket direction, component isomorphism, and joint naturality. The English and Chinese statements encode the same quantifiers and formulas.",
+          "definitions": "Definitions 2.1, 2.2, 3.1 and 3.2 identify racks, GL-structures and morphisms. Definitions 6.1 and 6.3 and Proposition 6.5 identify the ordinary tensor and separate homomorphism laws.",
+          "hypotheses": "Every object is a small rack with an action-preserving equivalence commuting with every left translation. Each tensor has the universal factorization property into every small GL-rack.",
+          "reviewer": "site-review-SlZKGcEqFe14zLwap1ZiNcKsLOrPRnaaL7QG3O_wsCY",
+          "scope": "The GLR subquestion is complete at the fixed small universe. The Rack subquestion, unital nuclei and the medial tensor are outside this registration. A component obstruction suffices even for an associator with additional coherence requirements.",
+          "source_statement": "Ta arXiv:2504.12671v4, page 23, Section 7 item (7), asks whether the ordinary tensor is associative in Rack and GLR. The frozen question selects GLR and spells out the natural isomorphism requirement."
+        },
+        "dependencies": "Target.lean uses Mathlib Rack, ShelfHom and equivalences. Solution.lean fixes Trureturing at f756fd7a6fd9869b09ad875b9114a42b6a8d663d, cites its result and adapts the finite proof with a direct wishpool_disproof for TaHasAssociator true. Kernel execution remains to be verified by the authorized remote checks.",
+        "domains": "TaObject true includes empty and nonempty carriers, finite and infinite racks, all admissible unary automorphisms, and all maps preserving both operations. Tensor maps range over all such objects.",
+        "evidence": {
+          "audit_sha256": "cf49859dd3ee1f4a99f6ff5f7628ed35bb864414e3b2209d11c20871af463b70",
+          "owner_pull_request": 1,
+          "proposal_sha256": "d7321fece8aa04a6837798e19b7f74eab4f17597f3183ebc0437809fd5955b74"
+        },
+        "nonvacuity": "Free GL-rack quotients provide tensor representatives including the empty case, and Proposition 6.5 supplies induced maps under arbitrary inputs. The test triple is valid in GLR and rules out any bijective component by a strict Hom-set inequality.",
+        "preparer": "site-publication-7d7bf06670c85b904829de7a9a29c90119d03d05",
+        "reviewer": "site-review-SlZKGcEqFe14zLwap1ZiNcKsLOrPRnaaL7QG3O_wsCY",
+        "source_sha256": "26e55c22a47fd2b41941d2ff5a340c35c24892dabe48c1a4979c3def27269bba",
+        "target_digest": "9b9742e5ce6860f6bd7a1b4030c0af62570252cf4b796f190b5e3bca1d4df15f"
+      },
+      "source": {
+        "authors": [
+          "Lực Ta"
+        ],
+        "locator": "arXiv:2504.12671v4, page 23, Section 7, item (7), whether the ordinary tensor is associative in GLR.",
+        "path": "README.md",
+        "prior_credit": "Lực Ta posed the question. Trureturing formalized a counterexample in GLR using a two-element trivial quandle twice and a three-element dihedral quandle, each equipped with the identity unary automorphism.",
+        "revision": "7d7bf06670c85b904829de7a9a29c90119d03d05",
+        "sha256": "26e55c22a47fd2b41941d2ff5a340c35c24892dabe48c1a4979c3def27269bba"
+      },
+      "state": "ready",
+      "target_digest": "9b9742e5ce6860f6bd7a1b4030c0af62570252cf4b796f190b5e3bca1d4df15f"
     }
   }
 }
