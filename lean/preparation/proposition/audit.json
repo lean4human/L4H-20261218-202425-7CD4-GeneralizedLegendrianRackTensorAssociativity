@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The same small universe includes empty, finite and infinite racks, nonquandles, and racks with nonidentity unary automorphisms.",
+      "clause": "glr-scope",
+      "conclusion": "The requested natural isomorphism is a positive existence proposition in exactly the GLR branch named in Section 7 item (7).",
+      "definitions": "TaHasAssociator true uses the general GL-structure in Definition 3.1 and the ordinary tensor characterized by Proposition 6.5.",
+      "dependencies": "The selected branch uses the preceding TaObject, TaHom, TaTensorProduct and TaHasAssociator declarations in Target.lean.",
+      "hypotheses": "The implication requiring identity unary structure has the false antecedent true = false, so general unary automorphisms are permitted.",
+      "nonvacuity": "The identity unary operation on any rack yields an object, while nonidentity admissible unary operations are also allowed.",
+      "quantifiers": "The closed proposition selects true and inherits the existential choice of a tensor and the universal quantification over the entire small GLR object type.",
+      "scope_and_credit": "This registration isolates the GLR associativity subquestion posed by Lực Ta. The separate Rack subquestion and the unital nuclei question retain their own scope.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "There is no inhabitedness, finiteness, idempotence, mediality or nonidentity requirement. On an empty carrier all universal equations hold.",
+      "clause": "objects",
+      "conclusion": "For true, the structure admits exactly a small rack and a GL-structure satisfying Definition 3.1 with the proof fields imposing the stated equations.",
+      "definitions": "Definition 2.1 is left self-distributivity with bijective left translations. Definition 3.1 adds a rack automorphism centralizing every translation.",
+      "dependencies": "The frozen target imports Mathlib.Algebra.Quandle for Rack and Shelf.act, and uses the ordinary Lean equivalence type.",
+      "hypotheses": "Rack provides the inverse action, unary is an equivalence, map_unary expresses preservation of the action and commute_unary expresses commuting with every left translation.",
+      "nonvacuity": "Every rack admits Equiv.refl as GL-structure. A trivial rack on two elements also admits the transposition as a nonidentity GL-structure.",
+      "quantifiers": "The carrier is an arbitrary Type and the two unary compatibility equations quantify universally over the carrier elements a and b.",
+      "scope_and_credit": "These are the GL-racks defined in Ta's Definition 3.1. The 2026 v4 text distinguishes the full category from its quandle and medial subcategories.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The definition permits noninjective, nonsurjective, constant or empty-domain maps when the equations hold. Isomorphism requirements enter later.",
+      "clause": "morphisms",
+      "conclusion": "The subtype contains precisely the GL-rack homomorphisms, so identity, composite and bijective inverse maps have the expected GLR meaning.",
+      "definitions": "The subtype consists of left action preserving ShelfHom maps with the extra equation f(uA(a)) = uB(f(a)), as in Definitions 2.2 and 3.2.",
+      "dependencies": "TaHom uses the Rack instance projected from each TaObject and Mathlib's action-preserving homomorphism notation.",
+      "hypotheses": "Bijective translations and unary equivalences ensure that preservation of each forward operation entails preservation of its inverse by cancellation.",
+      "nonvacuity": "Identity maps satisfy both preservation laws, and homomorphisms between identity-unary objects reduce to the underlying rack homomorphisms.",
+      "quantifiers": "TaHom is available for every pair of TaObject values and requires unary commutation at each source carrier element.",
+      "scope_and_credit": "The morphism test is Ta's Definition 3.2, which is separately preserved in both variables of the tensor universal property.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Targets may have arbitrary unary structure and may be empty or nonmedial. The chosen object and pure map exist for every ordered pair in the small universe.",
+      "clause": "ordinary-tensor",
+      "conclusion": "Every chosen tensor pair represents the bihomomorphism functor with the pure map, which determines the ordinary quotient tensor up to a unique isomorphism respecting pure tensors.",
+      "definitions": "map_right and map_left encode the forward T1 and T2 equations, unary_left and unary_right encode both equalities in T3, and unique factorization is Proposition 6.5.",
+      "dependencies": "TaBihom and TaHom express the slice and factorization conditions, and TaTensorProduct requires TaTensor data for every pair.",
+      "hypotheses": "Each slice is a rack and unary preserving map. Inverse translations and inverse unary operations are preserved automatically by invertibility and cancellation.",
+      "nonvacuity": "Definition 6.1 constructs a free GL-rack quotient and Proposition 6.5 proves its universal property. The small term construction uses only small carriers.",
+      "quantifiers": "The pure map obeys all four slice equations universally. For every small GL-rack X and every GL-rack bihomomorphism into it there is exactly one factorizing GL-rack map.",
+      "scope_and_credit": "Definitions 6.1 and 6.3 and Proposition 6.5 are attributed to Ta. The distinct medial tensor in Theorem 6.7 has its own associativity result.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The triple may repeat objects, contain an empty object, or involve any small GL-racks with nonidentity unary structures.",
+      "clause": "direction",
+      "conclusion": "The family has exactly the right-to-left direction in the bilingual question, and its inverse would furnish the opposite direction.",
+      "definitions": "The domain of alpha is T.obj A (T.obj B C) and its codomain is T.obj (T.obj A B) C. Both are ordinary tensor representatives.",
+      "dependencies": "The source question and Proposition 6.5 give the choice-invariant meaning of the TaTensorProduct and TaHasAssociator declarations.",
+      "hypotheses": "The pairwise universal property identifies different choices by compatible isomorphisms, so existence of the family is invariant under choice of representatives.",
+      "nonvacuity": "Tensor choices are provided by the ordinary term quotient and the question genuinely asks whether a family with bijective components exists.",
+      "quantifiers": "There exists a single representing tensor choice T and a family alpha with a component for every ordered triple A, B and C.",
+      "scope_and_credit": "The direction is an equivalent choice for Ta's associativity question. The existing Trureturing counterexample excludes this direction even at a fixed triple.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The witness uses two copies of a two-element trivial quandle and one three-element dihedral quandle, all with identity unary structures, within the universally quantified object domain.",
+      "clause": "all-components",
+      "conclusion": "Each component must be an isomorphism in GLR. Lack of a surjective GL-rack map at one triple excludes the global family.",
+      "definitions": "Each component is a TaHom, and a bijective homomorphism has a homomorphic inverse for the rack action and the unary operation.",
+      "dependencies": "TaHom and the bijective conjunct specify component isomorphisms. Solution.lean derives the obstruction from both tensor universal properties and instantiates taNoAssociator true.",
+      "hypotheses": "The forward component already preserves both operations, so injectivity and surjectivity are enough to transport both equations to its inverse.",
+      "nonvacuity": "The finite witness compares Hom sets for arbitrary universal tensor representatives; its inner and outer tensors have identity unary structures by uniqueness.",
+      "quantifiers": "For every triple of GLR objects the same family alpha is required to give a bijective underlying function.",
+      "scope_and_credit": "The explicit finite obstruction belongs to Trureturing's fixed prior solution. This registration exposes the GLR question and a representative-independent negation of its positive target.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The equation covers identities, composites, noninvertible morphisms and empty domains. Uniqueness forces the identity and composition laws of induced tensor maps.",
+      "clause": "three-variable-naturality",
+      "conclusion": "The equality leftMap(alpha(x)) = alpha'(rightMap(x)) is the commuting naturality square for the three-variable functors in the requested direction.",
+      "definitions": "TaTensorMap specifies each induced map by its values on pure tensors. The four instances form the two nested tensor maps of the naturality square.",
+      "dependencies": "TaTensor.universal establishes existence and uniqueness of maps satisfying TaTensorMap, and TaHasAssociator adds the universal naturality equation.",
+      "hypotheses": "Composing the target pure map with two input morphisms gives a bihomomorphism, so the universal property supplies exactly one induced tensor map. Iteration supplies each outer map.",
+      "nonvacuity": "All four antecedents can always be instantiated by the pairwise universal property, including the nested induced maps, so the implication encodes actual naturality.",
+      "quantifiers": "All six source and target objects, three input morphisms, four induced tensor morphisms, and each point x of the right bracketing are universally quantified.",
+      "scope_and_credit": "The bilingual target formulates the associativity question as a natural isomorphism. A missing isomorphism component also rules out a coherent associator for the ordinary tensor.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "d7321fece8aa04a6837798e19b7f74eab4f17597f3183ebc0437809fd5955b74",
+  "repository": "lean4human/L4H-20261218-202425-7CD4-GeneralizedLegendrianRackTensorAssociativity",
+  "reviewer_operation": "site-review-SlZKGcEqFe14zLwap1ZiNcKsLOrPRnaaL7QG3O_wsCY",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The text on page 23 explicitly asks whether the ordinary tensor is associative in GLR. Definitions 3.1 and 3.2, Definition 6.1 and Proposition 6.5 supply the full category and tensor laws. Preservation of the inverse operations follows by cancellation. The frozen README and Target.lean cover every mathematical clause in the GLR associativity subquestion. The choice of tensor representatives is immaterial by universal uniqueness, and each induced map exists uniquely, so the naturality implication has all required instances. The author, separate prior solution and bilingual formulas match the frozen sources. The GLR counterexample alone excludes the universal family, and the scope excludes the other questions in item (7).",
+  "source_digest": "26e55c22a47fd2b41941d2ff5a340c35c24892dabe48c1a4979c3def27269bba",
+  "target_id": "proposition"
+}
