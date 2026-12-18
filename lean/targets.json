@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261218-202425-7CD4-GeneralizedLegendrianRackTensorAssociativity",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "9b9742e5ce6860f6bd7a1b4030c0af62570252cf4b796f190b5e3bca1d4df15f",
+      "source": {
+        "revision": "42c4c455f31098155ccf803715f20b97c572cf70",
+        "path": "README.md",
+        "sha256": "eaa5129b243d0ec7bde55e0dc123866c7bcbe92e9d39d96985ac4f919dc3c47c",
+        "authors": [
+          "Lực Ta"
+        ],
+        "locator": "arXiv:2504.12671v4, page 23, Section 7, item (7), whether the ordinary tensor is associative in GLR.",
+        "prior_credit": "Lực Ta posed the question. Trureturing formalized a counterexample in GLR using a two-element trivial quandle twice and a three-element dihedral quandle, each equipped with the identity unary automorphism."
+      },
+      "reading": {
+        "en": {
+          "statement": "In the category GLR of generalized Legendrian racks, does the ordinary tensor product admit a natural isomorphism from $A \\otimes (B \\otimes C)$ to $(A \\otimes B) \\otimes C$? Its component must be an isomorphism in GLR for every triple of objects, and the family must be natural in all three variables.",
+          "title": "Associativity of the ordinary tensor product of generalized Legendrian racks",
+          "value": "Determine whether the ordinary GL-rack tensor has a natural associator on all triples of generalized Legendrian racks."
+        },
+        "zh": {
+          "statement": "在广义勒让德 rack 范畴 GLR 中，普通张量积是否存在从 $A \\otimes (B \\otimes C)$ 到 $(A \\otimes B) \\otimes C$ 的自然同构？每个对象三元组上的分量都须是 GLR 中的同构，且这一族同构须对三个变量均自然。",
+          "title": "广义勒让德 rack 的普通张量积结合性",
+          "value": "判定普通 GL-rack 张量积在全体广义勒让德 rack 三元组上是否有自然结合子。"
+        }
+      }
+    }
+  }
 }
